@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/:path*",
-      "destination": "https://replylingo-backend-elite.vercel.app/:path*"
+      "destination": "https://replylingo-backend-railway-production.up.railway.app/:path*"
     }
   ]
 }
